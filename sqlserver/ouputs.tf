@@ -1,0 +1,6 @@
+output "sqlserver_name" {
+    value = azurerm_mssql_server.sqlserver.name
+}
+output "sql_server_id" {
+    value = azurerm_mssql_server.sqlserver.id
+}
